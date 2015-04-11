@@ -1,5 +1,3 @@
-# Dev notes
-
 ## Setting up
 In order to be able to install the `TypeScript` package from Package Control, and also develop
 and test with a locally installed plug-in, you can add the local enlistment as a plug-in with a
