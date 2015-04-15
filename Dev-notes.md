@@ -56,7 +56,12 @@ object exposed from the module is a Python `logger` object from the standard [lo
 As well as writing to the log file, output is also sent to the Sublime Console. Any exceptions
 that occur also appear in the Sublime Console, and this is a good place to start investigating.
 
-Failing that, there are a couple of tools that can be used to provide an interactive
+For the Node process that runs the server, logging may be enabled by setting the TSS_LOG
+environment variable.  Set to `-level verbose` to enable verbose logging (for example, on OS X,
+from the Terminal run `export TSS_LOG="-level verbose"` before launching Sublime from the same
+terminal session).  Search on `TSS_LOG` in `./tsserver/tsserver.js` for more details on valid values.
+
+If logging doesn't help, there are a couple of tools that can be used to provide an interactive
 debugging experience.
 
 ### Visual Studio
