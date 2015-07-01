@@ -6,7 +6,8 @@ different name (here I use `TypeScriptLang`), and then disable one or the other 
 For example, to clone the repo locally and then add it as the `TypeScriptLang` plugin, use the below:
 
 ### Windows
-```
+
+```Batch
 cd C:\src
 git clone https://github.com/Microsoft/TypeScript-Sublime-Plugin.git
 MKLINK /J "%APPDATA%\Sublime Text 2\Packages\TypeScriptLang" "C:\src\TypeScript-Sublime-Plugin"
@@ -14,15 +15,24 @@ MKLINK /J "%APPDATA%\Sublime Text 3\Packages\TypeScriptLang" "C:\src\TypeScript-
 ```
 
 ### Mac
-```
+
+```Shell
 cd ~/src
 git clone https://github.com/Microsoft/TypeScript-Sublime-Plugin.git
-sudo ln -s ~/"src/TypeScript-Sublime-Plugin" ~/"Library/Application Support/Sublime Text 3/Packages/TypeScriptLang"
-sudo ln -s ~/"src/TypeScript-Sublime-Plugin" ~/"Library/Application Support/Sublime Text 2/Packages/TypeScriptLang"
+ln -s ~/"src/TypeScript-Sublime-Plugin" ~/"Library/Application Support/Sublime Text 3/Packages/TypeScriptLang"
+ln -s ~/"src/TypeScript-Sublime-Plugin" ~/"Library/Application Support/Sublime Text 2/Packages/TypeScriptLang"
 ```
 
-_Note: This puts the repo under a `src` folder and uses file system links to add it to the
-plugin folder.  Skip the ST2 or ST3 path addition if you don't have that version installed._
+### Linux
+
+```Shell
+cd ~/src
+git clone https://github.com/Microsoft/TypeScript-Sublime-Plugin.git
+ln -s ~/src/TypeScript-Sublime-Plugin ~/.config/sublime-text-2/Packages
+ln -s ~/src/TypeScript-Sublime-Plugin ~/.config/sublime-text-3/Packages
+
+*Note: This puts the repo under a `src` folder and uses file system links to add it to the
+plugin folder. Skip the ST2 or ST3 path addition if you don't have that version installed.*
 
 To disable the Package Control `TypeScript` plugin while you work with the local copy, open 
 the `Settings - User` file from Preferences, and add `"TypeScript"` to the `"ignored_packages"`
