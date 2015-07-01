@@ -30,6 +30,7 @@ cd ~/src
 git clone https://github.com/Microsoft/TypeScript-Sublime-Plugin.git
 ln -s ~/src/TypeScript-Sublime-Plugin ~/.config/sublime-text-2/Packages
 ln -s ~/src/TypeScript-Sublime-Plugin ~/.config/sublime-text-3/Packages
+```
 
 *Note: This puts the repo under a `src` folder and uses file system links to add it to the
 plugin folder. Skip the ST2 or ST3 path addition if you don't have that version installed.*
