@@ -61,8 +61,8 @@ via Package Control, and provides linting and error highlighting for code that d
 Liberal logging using the [logger](https://github.com/Microsoft/TypeScript-Sublime-Plugin/blob/master/libs/logger.py) module provided under the ./libs directory is
 often the fastest way to narrow down a problem.  See usage throughout the code
 for example of this. By default this writes logging calls to a `TS.log` file in the
-plugin folder.  The logging level can be set in the first few lines of TypeScript.py. The `log`
-object exposed from the module is a Python `logger` object from the standard [logging](https://docs.python.org/2.6/library/logging.html) module.
+plugin folder.  The logging level can be set in the `typescript/lib/global_vars.py` file.  Both
+the console log level and the log file level can be set independently.
 
 As well as writing to the log file, output is also sent to the Sublime Console. Any exceptions
 that occur also appear in the Sublime Console, and this is a good place to start investigating.
